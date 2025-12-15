@@ -1,0 +1,16 @@
+        body {
+            font-family: Arial;
+            text-align: center;
+            padding: 20px;
+        }
+        button {
+            width: 100px;
+            height: 80px;
+            margin: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:disabled {
+            background: green;
+            color: white;
+        }
